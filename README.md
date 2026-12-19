@@ -16,13 +16,13 @@ Gaylord Piddlehinton
 You need Python 3.9 or newer. csvnames has no dependencies.
 
 ```console
-pip install git+https://github.com/<your-username>/csvnames.git
+pip install git+https://github.com/paulski67/csvnames.git
 ```
 
 Or from a clone:
 
 ```console
-git clone https://github.com/<your-username>/csvnames.git
+git clone https://github.com/paulski67/csvnames.git
 cd csvnames
 pip install .
 ```
