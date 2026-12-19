@@ -16,7 +16,7 @@ python -m venv .venv && .venv/Scripts/python -m pip install -e ".[dev]"   # setu
 .venv/Scripts/csvnames examples/people.csv -n 5      # run the CLI
 ```
 
-CI (`.github/workflows/ci.yml`) runs ruff and pytest on Linux, Windows and macOS with Python 3.9 and 3.13.
+CI (`.github/workflows/ci.yml`) runs ruff and pytest on Linux, Windows and macOS with Python 3.9 and 3.13 (3.9 is skipped on Linux, which no longer provides it).
 
 ## Architecture
 
